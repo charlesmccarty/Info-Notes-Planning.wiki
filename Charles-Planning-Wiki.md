@@ -13,3 +13,4 @@
 * DOOH
 * Find a partner that will work with us for interstitial ads
 * Create a sales pipeline after meeting with Paul on the people we are recruiting, who has committed, and then a budget for getting this started. 
+* Contact the following to potentially partner with them: https://www.mogl.online
