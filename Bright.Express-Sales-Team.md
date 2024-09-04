@@ -35,7 +35,8 @@ To recruit from only the top business schools in the U.S to ensure the highest q
 * Annual sales competition with sales bracket (similar to March Madness)
 * Increased commission levels based on productivity
 * Free rent (if rent bonus is hit) in the best apartments in MN
-* Top monthly performer gets to drive Porsche
+* Top monthly performer gets to drive Porsche rental for month
+
 
 
 
