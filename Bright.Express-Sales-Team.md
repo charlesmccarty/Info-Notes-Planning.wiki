@@ -20,6 +20,8 @@ To recruit from only the top business schools in the U.S to ensure the highest q
 9. **Yale University (SOM)**  
 10. **Duke University (Fuqua)**
 
+* Have a rigorous interviewing protocol led by Paul Hearne
+
 ## Structure / Recruiting
 * Hire Mikey to begin with recruiting and team building
 
