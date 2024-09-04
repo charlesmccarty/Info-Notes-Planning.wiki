@@ -21,7 +21,7 @@ To recruit from only the top business schools in the U.S to ensure the highest q
 10. **Duke University (Fuqua)**
 
 ## Structure / Recruiting
-Hire Mikey to begin with recruiting and team building
+* Hire Mikey to begin with recruiting and team building
 
 ## Sales Training
 * 1-2 months of rigorous sales training before selling
