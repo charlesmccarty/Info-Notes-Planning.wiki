@@ -1,0 +1,35 @@
+# Business Plans:
+
+Must define the roles of Bright.Express operating, Bright.Express sales team, Bright.Space (DOOH), Bright.Blue (Machines, Telemetry). 
+
+We NEED to make sure that Bright.Express doesn't lose B.B business because existing operators will think that they are losing business selling their shitty planograms next to a Bright.Express machine that is vending amazing products. 
+
+Must start developing a gig worker app.
+
+## Bright.Express
+* Purchases new machines from Bright.Blue for x amount, up-sell them to gyms and universities
+* Operates a planogram and marketplace with brands and products (Market.Bright.Blue)
+* Operates the machines via Uber-like gig-worker platform web app
+  * Planogram with online nutritionist who use Market.Bright.Blue for locations to purchase products
+  * Store the inventory at locations such as gyms and universities
+  * Re-stocking via gig workers who use Bright.Express app
+  * Machine maintenance - contract this out existing vending operators
+* Partners with either Bright.Space or Adquick to provide DOOH on the machines
+Questions: 
+* How does the money flow, how / what do we pay gig workers, who purchases the products up front, who pays for the telemetry, who pays for the inventory management, who pays for the credit card terminals. 
+* Who do we work with to recommend products to gym goers and athletes
+* How do we work in NIL deals in the future to create branded subscription nutrition
+* Steps that need to be taken from the P.O to delivery. Where are the machines coming from, who delivers them, who installs them, etc. 
+## Bright.Blue US
+* Sells & refurbishes existing machines to vending operators i.e Breaktime Vending, Selecta, Pepsi, etc. 
+* Sells telemetry, payment processing, 
+
+## DOOH
+* Bright.Space
+  * Work with Will to provide projections for each location in the U.S and grow relationships with agencies in the U.S
+  * This means we need Will out here in the U.S (NY or LA) to start meeting with agencies
+* Pursue relationship with Adquick and potentially partner with them to sell ad space to different brands and other ad campaigns 
+
+# Monetization / Revenue Projections:
+## Bright.Express
+## Bright.Blue US
