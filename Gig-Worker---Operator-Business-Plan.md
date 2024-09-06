@@ -1,6 +1,8 @@
 # Gig worker App Development Customer Journey / Business Plan
 
-<img width="552" alt="Screenshot 2024-09-06 at 1 09 51 PM" src="https://github.com/user-attachments/assets/ec50b7ec-c0a7-4be2-9846-77f4897cc7f2">
+## Concept
+<img width="1441" alt="Screenshot 2024-09-06 at 5 19 29 PM" src="https://github.com/user-attachments/assets/424fdab3-1fad-4699-9930-4c6e1f51c3f2">
+
 
 ## Mission
 * Immediate scalability using gig workers at each location which has a machine that they operate
