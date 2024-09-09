@@ -1,17 +1,49 @@
-Charles Task:
-List of possible revenue streams for the following business models
--Key Components for Addressing Prescription Dispensing Liability:-
+# Revenue Streams for Bright.Express
 
-1. E-Prescription Verification System.  
-   The Bright Blue machines need a secure method to verify prescriptions and link them back to a licensed provider. An API patch between the pharmacy and machines would suffice. This plan could be effective on a local level.  
+## Revenue Stream for Gyms
+### Affiliate Program Sales
+* Give athletes and coaches their own branded program and affiliate link where they can sell their plan via social media. 
 
-2. Scaling Distribution with a Medication Management Company
-   Partnering with a medication management company could be a scalable solution over time. It could also help mitigate liability by managing the prescription process. Medication could be shipped directly to the Bright Blue machines, allowing members to pick it up after receiving education on the side effects, on their way to their Lifetime training session.
+### Subscriptions
+* Users subscribe to products they initially try, driving recurring revenue via digital signups through the vending machine interaction.
+* Membership Fees: Offering a subscription or membership program that provides additional benefits, such as discounts, exclusive products, or faster checkout, in exchange for a monthly or annual fee.
+* Coaching and Wellness Programs
 
-3. Pharmacist Oversight and Access Controls
-   Patients can be granted access to their medication only after consulting with a pharmacist to discuss side effects. Once completed, the pharmacist can remotely grant access to the medication, which the patient can then pick up at Lifetime. This process demonstrates a commitment to patient care through structured procedures. (Hashtag #CantSueMe! LOL)
+### DOOH / Interstitial Ads
+Watch an ad, download an app for a free or discounted product
 
-   Alternatively, you can provide patients with a video consultation or a video explanation of the medication and its side effects.  
+### Retail Sales
+Product Sales: Revenue from selling healthy food items directly to individuals using the kiosks. Snacks, meals, beverages, and all other products we sell through our blinx boxes.
+
+### Transaction Fees 
+Credit Card Fees: Earning a percentage of each transaction processed through our kiosks, especially if customers use a co-branded credit card issued in partnership with Mastercard.
+
+
+
+
+
+
+
+
+
+
+
+## Additional Revenue Streams
+* Sponsored Content: Revenue from sponsored recipes, wellness tips, and product placements within the kiosk interface (will come down the road)
+
+
+6. Coaching and Wellness Programs
+Biocoach Consulting: Offering personalized nutrition consulting services through the kiosks or a mobile app, which can be billed directly to individuals or subsidized by their employers or health insurance providers.
+Corporate Wellness Programs: Partnering with corporations to integrate our kiosk system into their wellness programs, providing employees with incentives and rewards for making healthy choices.
+
+7. Revenue from Additional Product Lines
+
+Healthy Meal Kits: Selling pre-packaged meal kits that can be picked up from the kiosks or delivered to individuals' homes or offices.
+Fitness and Wellness Products: Expanding product offerings to include fitness accessories, wellness supplements, and other health-related products available for purchase through the kiosks.
+
+
+3. Subscriptions
+
 
 Market Segmentation
 Lifetime Fitness
