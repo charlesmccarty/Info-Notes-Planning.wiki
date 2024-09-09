@@ -14,6 +14,7 @@
 ## App Functions
 * Platform that connects freelance gig worker operators with Bright.Blue vending machines and locations
 * Notifies gig worker when a location needs to be serviced or re-filled and offers a monetary payment from the location
+* Connect with Bright.Blue telemetry to access machine data and facilitate operation of machines. 
 
 ## Money Flow
 * Each machine should have a set monthly budget based off expected utilization rate.
@@ -40,6 +41,15 @@
 * Immediately, the Vision AI will ensure that the correct products and amount of products were stocked correctly in the machine. 
 * His job is accepted and the Bright.Express app deposits the money for the job into his account. 
 
+## How we will get gig workers
+* Each location, i.e. University of St. Thomas, will be responsible for sourcing gig-workers to operate their machine.
+* Universities can use their student worker population and gyms can use their current employees. 
+* Since machines can be re-stocked at any time, this will not take away from the productivity of their workers
+* This will provide additional sources of income for students and gym workers
+
+## Value of creating a Bright.Express platform
+* The more gig-workers on the platform app will provide more value to each location as the machines will be re-stocked quickly and efficiently
+* The more machines at each location will provide more value to the gig-workers as they will be receiving more bids and will be able to service a higher number of machines and make more money. 
 
 
 
