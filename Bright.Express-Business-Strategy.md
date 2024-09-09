@@ -23,7 +23,7 @@ Must start developing a gig worker app.
 * Steps that need to be taken from the P.O to delivery. Where are the machines coming from, who delivers them, who installs them, etc. 
 ## Bright.Blue US
 * Sells & refurbishes existing machines to vending operators i.e Breaktime Vending, Selecta, Pepsi, etc. 
-* Sells telemetry, payment processing, 
+* Sells telemetry, payment processing, card readers / terminals, and p.o.s systems. 
 
 ## DOOH
 * Bright.Space
