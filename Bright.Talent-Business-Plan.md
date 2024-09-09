@@ -3,6 +3,8 @@
 ## 1. Executive Summary
 **Bright.Talent** is a full-service agency designed to help athletes monetize their personal brand by connecting them with health and wellness companies. We offer athletes a platform to create, customize, and sell their own branded nutrition plans and supplements through a free-to-use model. Athletes can promote these products to their followers and earn commissions on sales without paying a subscription fee to use the service.
 
+We want to sign exclusivity contracts with athletes that allows them to only make transactions through our platform. If an athlete signs a deal with Redbull, we want a cut of the deal. 
+
 ## 2. Business Model
 
 ### 2.1 Athlete Recruitment and White-Label Services
