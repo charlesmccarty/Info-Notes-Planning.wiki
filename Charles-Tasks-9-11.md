@@ -12,6 +12,7 @@
 * Sponsored program partners!!!
 * Affiliate program partner to facilitate these relationships!!!
 * Turn this into a plan: https://github.com/bright-blue-im/MBB/wiki/Pharma-funding-directions
+* Abbot - figure out if they want to pay for a TV show, machine, or partner with us.
 
 
 
