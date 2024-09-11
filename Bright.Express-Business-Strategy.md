@@ -16,7 +16,7 @@ Must start developing a gig worker app.
   * Machine maintenance - contract this out existing vending operators
 * Partners with either Bright.Space or Adquick to provide DOOH on the machines
 
-Products:
+### Products:
 * ⁠Vending Operation for Gyms and Universities
 * Reselling Vending Hardware to Gyms and Universities 
 * Subscription MarketPlace
@@ -24,10 +24,10 @@ Products:
 (Launch TMT as B2C Subscription Platform)
 (Programatic Health from Vending and B2C Subscription Platform)
 
-Customers:
+### Customers:
 * ⁠Universities and Gyms (DIRECT)
 
-Sales Strategy:
+### Sales Strategy:
 * ⁠Create a demo lab at SecretLab office
 * ⁠⁠Define what products will be sold in the machine
 * ⁠⁠Define what subscription products can be sold outside machine
