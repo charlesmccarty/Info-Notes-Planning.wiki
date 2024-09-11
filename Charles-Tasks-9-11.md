@@ -11,6 +11,7 @@
 * Supplement pack partners!!!
 * Sponsored program partners!!!
 * Affiliate program partner to facilitate these relationships!!!
+* Turn this into a plan: https://github.com/bright-blue-im/MBB/wiki/Pharma-funding-directions
 
 
 
