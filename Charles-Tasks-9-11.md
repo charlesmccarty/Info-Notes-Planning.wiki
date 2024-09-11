@@ -1,6 +1,7 @@
 ## Charles Task List
 * Plan for gig worker app
-  * Contract with Whizz to get access to their workforce
+  * Contract with Whizz to get access to their workforce?
+  * Develop gig-worker journey to start creating flow of app
 * Collaborate with chef to get a list of brands we want to have sponsor the Bright.Family
 * Collaborate with Richard to find the best companies to target who will work all across the Bright.Family: Bright.Blue, Bright.Green, Fuzz.Day, Bright.Gold, Bright.Stud.io
 * Get list of brands from Jiri that he already has a relationship with so that we can start to pursue those relationships. 
