@@ -7,6 +7,11 @@
 * We need a plan for the gig worker app and how it is going to be structured. 
 * Business Plan for Bright.Express for Alex Mimis and the lawyers. 
 * Website and social media
+* Health food brand partners!!!
+* Supplement pack partners!!!
+* Sponsored program partners!!!
+* Affiliate program partner to facilitate these relationships!!!
+
 
 
 
