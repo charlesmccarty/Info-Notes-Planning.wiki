@@ -21,7 +21,7 @@
 * We need either a national or a local partner for Minneapolis and NY for a health food line and to develop a plan for getting these products into our machines in a timely manner while keeping the products fresh and safe to eat. 
 
 
-Completed:
+## Completed:
 * Contact Pradeep and Dan about access to telemetry and planogram software. 
 * Collaborate with chef to get a list of brands we want to have sponsor the Bright.Family
 * Collaborate with Richard to find the best companies to target who will work all across the Bright.Family: Bright.Blue, Bright.Green, Fuzz.Day, Bright.Gold, Bright.Stud.io
