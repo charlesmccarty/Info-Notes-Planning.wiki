@@ -2,16 +2,15 @@
 * Plan for gig worker app
   * Contract with Whizz to get access to their workforce?
   * Develop gig-worker journey to start creating flow of app
-* Collaborate with chef to get a list of brands we want to have sponsor the Bright.Family
-* Collaborate with Richard to find the best companies to target who will work all across the Bright.Family: Bright.Blue, Bright.Green, Fuzz.Day, Bright.Gold, Bright.Stud.io
-* Get list of brands from Jiri that he already has a relationship with so that we can start to pursue those relationships. 
 * We need a plan for the gig worker app and how it is going to be structured. 
 * Business Plan for Bright.Express for Alex Mimis and the lawyers. 
 * Website and social media
 * Health food brand partners!!!
 * Supplement pack partners!!!
+  * Vitamin Shoppe?
 * Sponsored program partners!!!
 * Affiliate program partner to facilitate these relationships!!!
+  * MOGL
 * Turn this into a plan: https://github.com/bright-blue-im/MBB/wiki/Pharma-funding-directions
 * Abbot - figure out if they want to pay for a TV show, machine, or partner with us.
 * How do we get McDonalds? Chic-fil-a?
@@ -22,6 +21,11 @@
 * We need either a national or a local partner for Minneapolis and NY for a health food line and to develop a plan for getting these products into our machines in a timely manner while keeping the products fresh and safe to eat. 
 
 
+Completed:
+* Contact Pradeep and Dan about access to telemetry and planogram software. 
+* Collaborate with chef to get a list of brands we want to have sponsor the Bright.Family
+* Collaborate with Richard to find the best companies to target who will work all across the Bright.Family: Bright.Blue, Bright.Green, Fuzz.Day, Bright.Gold, Bright.Stud.io
+* Get list of brands from Jiri that he already has a relationship with so that we can start to pursue those relationships. 
 
 
 
