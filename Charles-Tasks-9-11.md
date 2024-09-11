@@ -13,6 +13,7 @@
 * Affiliate program partner to facilitate these relationships!!!
 * Turn this into a plan: https://github.com/bright-blue-im/MBB/wiki/Pharma-funding-directions
 * Abbot - figure out if they want to pay for a TV show, machine, or partner with us.
+* How do we get McDonalds? Chic-fil-a?
 
 # Important!
 * We need an info deck, pitch deck, or some sort of information that we can start sending out and posting about. Something we can share on social media, something we can post on linkedIn, etc. Info on all of the Bright companies, what we offer, who we are looking for partnerships with, etc. 
