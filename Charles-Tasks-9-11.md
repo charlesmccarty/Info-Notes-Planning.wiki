@@ -9,8 +9,6 @@
 * Supplement pack partners
   * Vitamin Shoppe (with Uber Eats)
 * Sponsored program partners
-* Affiliate program partner to facilitate these relationships
-  * MOGL
 * Turn this into a plan: https://github.com/bright-blue-im/MBB/wiki/Pharma-funding-directions
 * Abbot - figure out if they want to pay for a TV show, machine, or partner with us.
 * How do we get McDonalds? Chic-fil-a?
@@ -26,6 +24,8 @@
 * Collaborate with chef to get a list of brands we want to have sponsor the Bright.Family
 * Collaborate with Richard to find the best companies to target who will work all across the Bright.Family: Bright.Blue, Bright.Green, Fuzz.Day, Bright.Gold, Bright.Stud.io
 * Get list of brands from Jiri that he already has a relationship with so that we can start to pursue those relationships. 
+* Affiliate program partner to facilitate these relationships
+  * MOGL - Update: Set a price, they connect us with the athlete. Typically is a 1-3 month campaign and they do not work on the affiliate side of things. 
 
 
 
