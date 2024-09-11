@@ -1,5 +1,4 @@
 ## Charles Task List
-* Get access to planogram software from Pradeep (For Jason and Charles)
 * Plan for gig worker app
   * Contract with Whizz to get access to their workforce
 * Collaborate with chef to get a list of brands we want to have sponsor the Bright.Family
