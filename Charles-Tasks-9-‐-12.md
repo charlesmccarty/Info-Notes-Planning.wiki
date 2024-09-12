@@ -17,7 +17,7 @@
 * Task list legality related:
   * Business reseller certificate
   * DUNS / UEI Number for working with public universities (needed to place / accept bids at public universities)
-
+* Get Bill in at UNFI event and see if some of them want to sponsor the show. 
 # Important!
 * We need an info deck, pitch deck, or some sort of information that we can start sending out and posting about. Something we can share on social media, something we can post on linkedIn, etc. Info on all of the Bright companies, what we offer, who we are looking for partnerships with, etc. 
 * We need either a national or a local partner for Minneapolis and NY for a health food line and to develop a plan for getting these products into our machines in a timely manner while keeping the products fresh and safe to eat. 
