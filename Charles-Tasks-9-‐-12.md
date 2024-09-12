@@ -13,6 +13,9 @@
 * Abbot - figure out if they want to pay for a TV show, machine, or partner with us.
 * How do we get McDonalds? Chic-fil-a?
 * Chat with Nathan to get a store front for demo machines and get a p.o to Jiri for the machines
+* Chat with Alex Mimis about: 
+![image](https://github.com/user-attachments/assets/2b66172f-ffe3-4e0e-a8c5-288d161e31fa)
+
 
 # Important!
 * We need an info deck, pitch deck, or some sort of information that we can start sending out and posting about. Something we can share on social media, something we can post on linkedIn, etc. Info on all of the Bright companies, what we offer, who we are looking for partnerships with, etc. 
