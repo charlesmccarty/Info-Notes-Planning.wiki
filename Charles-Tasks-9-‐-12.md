@@ -29,6 +29,9 @@
 * Get list of brands from Jiri that he already has a relationship with so that we can start to pursue those relationships. 
 * Affiliate program partner to facilitate these relationships
   * MOGL - Update: Set a price, they connect us with the athlete. Typically is a 1-3 month campaign and they do not work on the affiliate side of things. 
-
+* Started a relationship with UNFI for products in the machines. We can integrate M.B.B directly into their program. 
+* Created pitch deck for NYC Central Park
+* Had a phone call with Planet Fitness and created a pitch deck for them.
+* Scheduled another meeting set-up at Los Campeones for either the 26th or 27th of September
 
 
