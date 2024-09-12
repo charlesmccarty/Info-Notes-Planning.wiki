@@ -5,8 +5,9 @@
 * We need a plan for the gig worker app and how it is going to be structured. 
 * Business Plan for Bright.Express for Alex Mimis and the lawyers. 
 * Website and social media
-* Health food brand partners
 * Supplement pack partners
+* Health food brand partners
+  * UNFI
   * Vitamin Shoppe (with Uber Eats)
 * Sponsored program partners
 * Turn this into a plan: https://github.com/bright-blue-im/MBB/wiki/Pharma-funding-directions
