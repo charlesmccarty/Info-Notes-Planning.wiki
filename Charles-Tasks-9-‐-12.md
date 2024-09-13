@@ -1,27 +1,18 @@
 ## Charles Task List
-* Plan for gig worker app
-  * Contract with Whizz to get access to their workforce?
-  * Develop gig-worker journey to start creating flow of app
-* We need a plan for the gig worker app and how it is going to be structured. 
-* Business Plan for Bright.Express for Alex Mimis and the lawyers. 
 * Website and social media
+* Make sure that M.B.B is up an running (talk to dev guys)
 * Supplement pack partners
-* Health food brand partners
-  * UNFI
-  * Vitamin Shoppe (with Uber Eats)
 * Sponsored program partners
+  * Abbott, Chanel, Eli Lilly, LVMH...
 * Turn this into a plan: https://github.com/bright-blue-im/MBB/wiki/Pharma-funding-directions
 * Abbot - figure out if they want to pay for a TV show, machine, or partner with us.
 * How do we get McDonalds? Chic-fil-a?
 * Chat with Nathan to get a store front for demo machines and get a p.o to Jiri for the machines
 * Task list legality related:
   * Business reseller certificate
+  * Once created, start putting UNFI products into M.B.B
   * DUNS / UEI Number for working with public universities (needed to place / accept bids at public universities)
 * Get Bill in at UNFI event and see if some of them want to sponsor the show. 
-# Important!
-* We need an info deck, pitch deck, or some sort of information that we can start sending out and posting about. Something we can share on social media, something we can post on linkedIn, etc. Info on all of the Bright companies, what we offer, who we are looking for partnerships with, etc. 
-* We need either a national or a local partner for Minneapolis and NY for a health food line and to develop a plan for getting these products into our machines in a timely manner while keeping the products fresh and safe to eat. 
-
 
 ## Completed:
 * Contact Pradeep and Dan about access to telemetry and planogram software. 
@@ -34,5 +25,18 @@
 * Created pitch deck for NYC Central Park
 * Had a phone call with Planet Fitness and created a pitch deck for them.
 * Scheduled another meeting set-up at Los Campeones for either the 26th or 27th of September
+* We need an info deck, pitch deck, or some sort of information that we can start sending out and posting about. Something we can share on social media, something we can post on linkedIn, etc. Info on all of the Bright companies, what we offer, who we are looking for partnerships with, etc. 
+  * https://docs.google.com/presentation/d/1vvl8o_tx1UWADzvQnnuTSdsTIvxbK490cztBBBC58Fg/edit?usp=sharing
+  * https://docs.google.com/presentation/d/1Y3Z8K0TDGlc7NX0zIIcYePpCAwCc-EM3EmxiSjv0_v4/edit?usp=sharing
+* We need either a national or a local partner for Minneapolis and NY for a health food line and to develop a plan for getting these products into our machines in a timely manner while keeping the products fresh and safe to eat. 
+  * UNFI (for initial machine rollout)
+* Health food brand partners
+  * UNFI
+  * Vitamin Shoppe (with Uber Eats)
+* Plan for gig worker app
+  * Develop gig-worker journey to start creating flow of app
+  * We need a plan for the gig worker app and how it is going to be structured. 
+  * https://www.figma.com/design/fpI49kcj6XrkrdlqAl0TuT/Bright.Express-Products?node-id=0-1&node-type=canvas&t=zhA9G5XL2wEzA9Hs-0
+* Business Plan for Bright.Express for Alex Mimis and the lawyers. 
 
 
