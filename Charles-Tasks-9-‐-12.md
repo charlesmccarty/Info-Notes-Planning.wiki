@@ -14,6 +14,7 @@
   * Business reseller certificate
   * Once created, start putting UNFI products into M.B.B
   * DUNS / UEI Number for working with public universities (needed to place / accept bids at public universities)
+  * Sales and use tax certificate:
 * Get Bill in at UNFI event and see if some of them want to sponsor the show. 
 
 ## Completed:
