@@ -2,7 +2,6 @@
 * Bright.Express Business Plan
 * Website, social media
 * Bug Jiri about the machines
-* Make sure that M.B.B is up an running (talk to dev guys)
 * Supplement pack partners
 * Sponsored program partners
   * Abbott, Chanel, Eli Lilly, LVMH...
@@ -16,6 +15,11 @@
   * DUNS / UEI Number for working with public universities (needed to place / accept bids at public universities)
   * Sales and use tax certificate:
 * Get Bill in at UNFI event and see if some of them want to sponsor the show. 
+* Make sure that M.B.B is up an running (talked to Christian about what we need to do to get it running)
+  * Make sure that the checkout is running (test)
+  * Test the UI stuff
+  * Update / Rebrand the website so that it is functional
+  * Must complete partnership with UNIF to determine what the process will look like to integrate into drop shipping platforms
 
 ## Completed:
 * Contact Pradeep and Dan about access to telemetry and planogram software. 
@@ -42,6 +46,9 @@
   * https://www.figma.com/design/fpI49kcj6XrkrdlqAl0TuT/Bright.Express-Products?node-id=0-1&node-type=canvas&t=zhA9G5XL2wEzA9Hs-0
 * https://github.com/bright-blue-im/MBB/wiki/Bright.Family-Integration-and-Strategic-Plan
 * https://github.com/charlesmccarty/Info-Notes-Planning/wiki/Revenue-Stream
+
+
+  
 
 
 
