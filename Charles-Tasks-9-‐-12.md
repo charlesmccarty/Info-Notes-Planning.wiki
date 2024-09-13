@@ -1,5 +1,6 @@
 ## Charles Task List
-* Website and social media
+* Bright.Express Business Plan
+* Website, social media
 * Bug Jiri about the machines
 * Make sure that M.B.B is up an running (talk to dev guys)
 * Supplement pack partners
