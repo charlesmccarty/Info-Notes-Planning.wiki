@@ -38,6 +38,8 @@
   * Develop gig-worker journey to start creating flow of app
   * We need a plan for the gig worker app and how it is going to be structured. 
   * https://www.figma.com/design/fpI49kcj6XrkrdlqAl0TuT/Bright.Express-Products?node-id=0-1&node-type=canvas&t=zhA9G5XL2wEzA9Hs-0
-* Business Plan for Bright.Express for Alex Mimis and the lawyers. 
+* https://github.com/bright-blue-im/MBB/wiki/Bright.Family-Integration-and-Strategic-Plan
+* https://github.com/charlesmccarty/Info-Notes-Planning/wiki/Revenue-Stream
+
 
 
